@@ -1,0 +1,5 @@
+nbs = input("Please Enter Your Numbers Here: ")
+maxi = max([int(x) for x in nbs.split()])
+mini = min([int(y) for y in nbs.split()])
+print("Max:", maxi)
+print("Min:", mini)
